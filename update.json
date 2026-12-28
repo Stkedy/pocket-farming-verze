@@ -1,0 +1,12 @@
+{
+ "version": "0.1.0",
+ "date": "2026-12-28",
+ "notes": [
+  "První verze pro PC: německý venkov, ovládací seznam a aktualizace přímo ve hře"
+ ],
+ "pck": {
+  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.1.0.pck",
+  "sha256": "854c283186f987b2e0b475d708974f686f5d96cd34ceb4aa9a63a8f4addc817d",
+  "size": 5465924
+ }
+}
