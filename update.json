@@ -1,16 +1,18 @@
 {
- "version": "0.2.2",
+ "version": "0.3.0",
  "date": "2026-12-28",
  "notes": [
-  "Pět uložených farem s ručním uložením a třemi automatickými zálohami",
-  "Hlavní nabídka, za kterou žije tvoje farma. Esc otevře nabídku a zastaví hru, F5 uloží",
-  "Tvoje dosavadní farma je na první pozici",
-  "Nahlásit problém (F9): hra připraví soubor, který pošleš autorovi",
-  "Po pádu hra při dalším spuštění sama nabídne hlášení"
+  "Nová hra začíná na prázdné parcele s penězi na první vybavení",
+  "Tutoriál tě provede začátkem a po něm čeká 25 úkolů s odměnou. Vypnout jde v Nastavení",
+  "Bazar ojetých strojů v Obchodě",
+  "Práce na polích sousedů, kterou si vyděláš na další vybavení",
+  "Stavba vlastního dvora krok za krokem",
+  "Krajina a domy mají zase původní vzhled",
+  "Rozehrané farmy pokračují a po splnění starých cílů dostanou nové úkoly"
  ],
  "pck": {
-  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.2.2.pck",
-  "sha256": "2b92924e1ce7b3936fc30224c77238dd7dc8a5ee9bf12e8e8f28ed470c3e4764",
-  "size": 3430220
+  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.3.0.pck",
+  "sha256": "644d11d4daca74e1413c4385a05c541111e450d18db95943215ced6d9b98f5cd",
+  "size": 3655824
  }
 }
