@@ -1,12 +1,17 @@
 {
- "version": "0.1.0",
+ "version": "0.2.0",
  "date": "2026-12-28",
  "notes": [
-  "První verze pro PC: německý venkov, ovládací seznam a aktualizace přímo ve hře"
+  "Nový low-poly vzhled: hranaté stromy, plodiny, stroje i krajina v čistých barvách.",
+  "Hra běží výrazně rychleji a kvalitu obrazu si sama přizpůsobí počítači. V nastavení ji můžeš zvolit i ručně.",
+  "Pravé menu je mnohem menší a průhledné, pod myší ztmavne a dá se sbalit.",
+  "Nové animace: stroje na pružinách, kouř při startu, plachta na vlečce, souvislý proud zrna. Za kultivátorem létají ptáci, na dvoře jsou slepice a pes, ve vsi chodí lidé.",
+  "Stroje, pole a místa mají česká jména.",
+  "Klávesa F3 ukáže, jak plynule hra běží."
  ],
  "pck": {
-  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.1.0.pck",
-  "sha256": "854c283186f987b2e0b475d708974f686f5d96cd34ceb4aa9a63a8f4addc817d",
-  "size": 5465924
+  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.2.0.pck",
+  "sha256": "013b817ef6f22a71817a5748ac2e9de83725b1b46a1c30b2f6feff841ffeaaa5",
+  "size": 3395524
  }
 }
