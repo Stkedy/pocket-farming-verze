@@ -1,13 +1,16 @@
 {
- "version": "0.2.1",
+ "version": "0.2.2",
  "date": "2026-12-28",
  "notes": [
-  "Všechny ceny jsou v korunách. Rozehraná farma se převede sama, poměr cen zůstává stejný.",
-  "Graf v Hospodaření má zase čitelné popisky."
+  "Pět uložených farem s ručním uložením a třemi automatickými zálohami",
+  "Hlavní nabídka, za kterou žije tvoje farma. Esc otevře nabídku a zastaví hru, F5 uloží",
+  "Tvoje dosavadní farma je na první pozici",
+  "Nahlásit problém (F9): hra připraví soubor, který pošleš autorovi",
+  "Po pádu hra při dalším spuštění sama nabídne hlášení"
  ],
  "pck": {
-  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.2.1.pck",
-  "sha256": "496eb5cfcdaca440f7fb8222bfbde88f95f93cf86c08fbbbee224954ea5c18b7",
-  "size": 3396244
+  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.2.2.pck",
+  "sha256": "2b92924e1ce7b3936fc30224c77238dd7dc8a5ee9bf12e8e8f28ed470c3e4764",
+  "size": 3430220
  }
 }
