@@ -1,18 +1,18 @@
 {
- "version": "0.3.0",
- "date": "2026-12-28",
+ "version": "0.4.0",
+ "date": "2026-12-29",
  "notes": [
-  "Nová hra začíná na prázdné parcele s penězi na první vybavení",
-  "Tutoriál tě provede začátkem a po něm čeká 25 úkolů s odměnou. Vypnout jde v Nastavení",
-  "Bazar ojetých strojů v Obchodě",
-  "Práce na polích sousedů, kterou si vyděláš na další vybavení",
-  "Stavba vlastního dvora krok za krokem",
-  "Krajina a domy mají zase původní vzhled",
-  "Rozehrané farmy pokračují a po splnění starých cílů dostanou nové úkoly"
+  "Slepice a kurník: krmení, podestýlka a prodej vajec",
+  "Krávy a pastva: mléko, telata a hnůj, který zúrodní pole",
+  "Mlékárna, ve které z mléka vyrobíš sýr",
+  "Sláma zůstane po sklizni na poli, slisuješ ji do balíků a svezeš",
+  "Suroviny do výroby zavážejí stroje, i opakovaně",
+  "Stroje s opakovanými příkazy si půjčují nářadí, když ho není dost",
+  "Rozehrané farmy pokračují beze ztráty"
  ],
  "pck": {
-  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.3.0.pck",
-  "sha256": "644d11d4daca74e1413c4385a05c541111e450d18db95943215ced6d9b98f5cd",
-  "size": 3655824
+  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.4.0.pck",
+  "sha256": "a78a2d4f903058116f6349edaa66fcd3c8d735de7b03fbf7193ff19fb25860f9",
+  "size": 4612800
  }
 }
