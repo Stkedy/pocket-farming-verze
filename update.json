@@ -1,18 +1,18 @@
 {
- "version": "0.4.0",
+ "version": "0.5.0",
  "date": "2026-12-29",
  "notes": [
-  "Slepice a kurník: krmení, podestýlka a prodej vajec",
-  "Krávy a pastva: mléko, telata a hnůj, který zúrodní pole",
-  "Mlékárna, ve které z mléka vyrobíš sýr",
-  "Sláma zůstane po sklizni na poli, slisuješ ji do balíků a svezeš",
-  "Suroviny do výroby zavážejí stroje, i opakovaně",
-  "Stroje s opakovanými příkazy si půjčují nářadí, když ho není dost",
+  "Trh s vývojem cen, roční smlouvy a události v kraji, okno Trh (T)",
+  "Dobré jméno u odběratelů a projekty, které opraví náves a starý mlýn ve Lhotce",
+  "Stroje se opotřebují, opraví je servis nebo vlastní dílna u brány",
+  "Úvěr u banky a přehled, na čem farma vydělává (H)",
+  "Kronika farmy s kapitolami, rekordy a bilancí každého roku (K)",
+  "Délku roku si zvolíš: 12, 20 nebo 28 dní",
   "Rozehrané farmy pokračují beze ztráty"
  ],
  "pck": {
-  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.4.0.pck",
-  "sha256": "a78a2d4f903058116f6349edaa66fcd3c8d735de7b03fbf7193ff19fb25860f9",
-  "size": 4612800
+  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.5.0.pck",
+  "sha256": "c62a5b3e1bc87302708a97e9a228c94514d1fa2af64f121e7ee4e0d3d479b6b8",
+  "size": 5546376
  }
 }
