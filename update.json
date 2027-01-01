@@ -1,18 +1,19 @@
 {
- "version": "0.6.0",
+ "version": "0.7.0",
  "date": "2027-01-01",
  "notes": [
-  "Velké stroje: Zubr 360, Žnec 900 a široké nářadí, které se na poli rozloží",
-  "Druhá hala a čtyři velké lány",
-  "Brambory, chlazený sklad a výrobna lupínků",
-  "Cukrová řepa, šestiřádkový sklízeč a odvoz vlakem z nádraží",
-  "Plevel, postřikovač a bio úroda s vyšší cenou",
-  "Velký stroj ti prodejce před koupí zdarma předvede na tvém poli",
-  "Rozehrané farmy pokračují beze ztráty"
+  "Pravidla farmy: z krátkých vět poskládáš, co mají stroje dělat samy. Nahrazují správce polí, okno Pravidla (P)",
+  "Plán dne: časová osa všech strojů, kde práci přetáhneš na jindy nebo na jiný stroj (L)",
+  "Upozornění na úzká místa a mapa odvozu (M)",
+  "Označíš víc polí najednou a zadáš jim jednu práci",
+  "Zaměstnanci s rolemi, mzdou a spokojeností a ubytovna pro další čtyři lidi (Z)",
+  "Život na dvoře: lidé nastupují do strojů, pracují v dílně a u zvířat, svačí a večer jdou domů",
+  "Na velké farmě se stroje méně blokují u sila a u stáje",
+  "Rozehrané farmy pokračují beze ztráty, zapnutý správce se změní na stejná pravidla"
  ],
  "pck": {
-  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.6.0.pck",
-  "sha256": "d759d5d02379f4efd9fb655da4c35f08db4430160b395704cde2fe5c96f9b5f6",
-  "size": 7628004
+  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.7.0.pck",
+  "sha256": "8717ed896a7a94a0e5e99f286a1294e6016b08286e8318815bc8626cda42729e",
+  "size": 8108116
  }
 }
