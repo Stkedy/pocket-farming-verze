@@ -1,18 +1,18 @@
 {
- "version": "0.5.0",
- "date": "2026-12-29",
+ "version": "0.6.0",
+ "date": "2027-01-01",
  "notes": [
-  "Trh s vývojem cen, roční smlouvy a události v kraji, okno Trh (T)",
-  "Dobré jméno u odběratelů a projekty, které opraví náves a starý mlýn ve Lhotce",
-  "Stroje se opotřebují, opraví je servis nebo vlastní dílna u brány",
-  "Úvěr u banky a přehled, na čem farma vydělává (H)",
-  "Kronika farmy s kapitolami, rekordy a bilancí každého roku (K)",
-  "Délku roku si zvolíš: 12, 20 nebo 28 dní",
+  "Velké stroje: Zubr 360, Žnec 900 a široké nářadí, které se na poli rozloží",
+  "Druhá hala a čtyři velké lány",
+  "Brambory, chlazený sklad a výrobna lupínků",
+  "Cukrová řepa, šestiřádkový sklízeč a odvoz vlakem z nádraží",
+  "Plevel, postřikovač a bio úroda s vyšší cenou",
+  "Velký stroj ti prodejce před koupí zdarma předvede na tvém poli",
   "Rozehrané farmy pokračují beze ztráty"
  ],
  "pck": {
-  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.5.0.pck",
-  "sha256": "c62a5b3e1bc87302708a97e9a228c94514d1fa2af64f121e7ee4e0d3d479b6b8",
-  "size": 5546376
+  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.6.0.pck",
+  "sha256": "d759d5d02379f4efd9fb655da4c35f08db4430160b395704cde2fe5c96f9b5f6",
+  "size": 7628004
  }
 }
