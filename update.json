@@ -1,19 +1,19 @@
 {
- "version": "0.7.0",
- "date": "2027-01-01",
+ "version": "0.8.0",
+ "date": "2027-01-02",
  "notes": [
-  "Pravidla farmy: z krátkých vět poskládáš, co mají stroje dělat samy. Nahrazují správce polí, okno Pravidla (P)",
-  "Plán dne: časová osa všech strojů, kde práci přetáhneš na jindy nebo na jiný stroj (L)",
-  "Upozornění na úzká místa a mapa odvozu (M)",
-  "Označíš víc polí najednou a zadáš jim jednu práci",
-  "Zaměstnanci s rolemi, mzdou a spokojeností a ubytovna pro další čtyři lidi (Z)",
-  "Život na dvoře: lidé nastupují do strojů, pracují v dílně a u zvířat, svačí a večer jdou domů",
-  "Na velké farmě se stroje méně blokují u sila a u stáje",
-  "Rozehrané farmy pokračují beze ztráty, zapnutý správce se změní na stejná pravidla"
+  "Druhá farma ve vinném kraji: parcelu koupíš v Obchodu na záložce Další kraj od úrovně 26, peníze a dobré jméno mají obě farmy společné",
+  "Mezi farmami přepínáš nad seznamem vpravo a ta druhá mezitím pracuje dál",
+  "Vinice a víno: řez, vázání, sklizeň hroznů, lisovna a sklep, kde víno zraje",
+  "Sady jabloní a meruněk, mošt, sušené ovoce, marmeláda a koláče",
+  "Vlak vozí zboží mezi farmami, třeba mouku z Lhotky do pekárny (V)",
+  "Společné zakázky, na které dodávají obě farmy",
+  "Hotové sady pravidel pro vinařství a ovocnářství",
+  "Rozehrané farmy pokračují beze ztráty"
  ],
  "pck": {
-  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.7.0.pck",
-  "sha256": "8717ed896a7a94a0e5e99f286a1294e6016b08286e8318815bc8626cda42729e",
-  "size": 8108116
+  "url": "https://raw.githubusercontent.com/Stkedy/pocket-farming-verze/main/PocketFarming-0.8.0.pck",
+  "sha256": "a23c887b9110df7778bd5d2faed6d7aa8c11cee76b508b0356c984f9d95fa3cf",
+  "size": 13719328
  }
 }
